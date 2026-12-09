@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f3f4f6;
+  font-family: system-ui, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding-top: 2rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  padding: 1.2rem 1.5rem;
+  width: 340px;
+  text-align: center;
+}
+
+.card::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.types {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+}
+
+.types label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.clock {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin: 1rem 0 0.6rem;
+}
+
+.status {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.status b {
+  color: #3730a3;
+  font-size: 1rem;
+}
+
+button {
+  float: left;
+  background: #3b82f6;
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.75rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2563eb;
+}
